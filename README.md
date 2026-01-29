@@ -1,5 +1,8 @@
 # 💫 About Me:
-My name is Abdul-Karim Dawodu.<br>I am currently attending Conestoga College in Ontario, Canada.<br>I am undergoing my bachelor’s degree in computer science. <br>I am in my second year of the program.
+My name is Abdul‑Karim Dawodu, and I’m a second‑year computer science student at Conestoga College with a passion for building real systems end‑to‑end. I’ve worked with C/C++, Java, and Python to develop full‑stack projects that taught me how to design, implement, and debug software across the entire lifecycle.
+One of my recent projects involved parsing complex Unicode data and visualizing it in Python — it pushed me to break problems down, engineer modular solutions, and use tools like matplotlib effectively.
+I thrive in small, collaborative teams where we combine different perspectives to solve problems, and I’m motivated by continuous learning. I’m looking for an internship where I can contribute to backend or full‑stack development while building the foundation for my future specialization in AI/ML.
+
 
 
 ## 🌐 Socials:
